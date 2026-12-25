@@ -100,18 +100,15 @@ Doanh thu TB 1 KH = DIVIDE([Tổng Doanh thu], [Số khách hàng], 0)
 
 ## 💡 Key insights
 
-**Retail chain, full year 2018 (page 2)**
-- **Revenue is 1,199,308 with 715,693 gross profit**, a gross margin of **59.68%**. The chain reached **96.8% of its KPI**, just short of target.
-- **Two markets carry the business:** the USA (51.1%) and Mexico (39.9%) generate about 91% of gross profit; Canada contributes 9.0%.
-- **Sales peak at year end:** November (114K) and December (120K) bring in about 19.5% of annual revenue, while January to October stays between 92K and 101K → **plan stock and staffing ahead of Q4**.
+**Retail chain – full year 2018**
+- **Revenue is 1,199,308 with 715,693 gross profit**, a gross margin of 59.68%. Monthly margin stays at about 59–60%, so growth comes from volume, not margin.
+- **The year-end peak is short:** revenue averages about 3.2K a day from January to October, 3.8K in November and 5.1K on 1–11 December, then returns to about 3.2K → **build stock before November and slow replenishment from mid-December**.
+- **Risk sits in markets, not brands:** the USA (51.1%) and Mexico (39.9%) generate about 91% of gross profit, while the top brand, Hermanos, holds only about 3% of revenue.
  
-**Brands, 1 January – 11 December 2018 (page 1)**
-- **Revenue is spread across many brands:** the #1 brand, Hermanos (35,276), holds only 3.1% of revenue and the top 5 hold 14.4% → low dependence on any single brand.
- 
-**Sales team, 2018 – 2019 (page 3)**
-- **Revenue is 2,062,160,000 from 1,951 contracts**, or about 1.06M per contract.
-- **QL04 (349M) and QL07 (335M)** lead the seven managers and together bring in about 33% of revenue.
-- **Miền Nam (South) is the largest region (39.16%)**, yet the five lowest-revenue employees are also there → **review workload and coaching in this region**.
+**Sales team – January 2018 to November 2019**
+- **Revenue is 2,062,160,000 from 1,951 contracts**, about 1.06M per contract.
+- **Miền Nam (South) is the largest region (39.2%) but has the lowest revenue per employee:** 19.2M with 42 staff, versus 22.2M in the North and 21.0M in the Central region (29 staff each) → **review productivity before adding headcount**.
+- **QL04 (349M) and QL07 (335M)** lead the seven managers and bring in about 33% of revenue.
  
 ## ⚠️ Limitations
 - **Top customers are grouped by first name**, so different customers who share a name are combined. Grouping by `customer_id` would give the true ranking.
