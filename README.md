@@ -100,19 +100,19 @@ Doanh thu TB 1 KH = DIVIDE([Tổng Doanh thu], [Số khách hàng], 0)
 
 ## 💡 Key insights
 
-**Retail chain – full year 2018**
+**Retail chain, full year 2018 (page 2)**
 - **Revenue is 1,199,308 with 715,693 gross profit**, a gross margin of **59.68%**. The chain reached **96.8% of its KPI**, just short of target.
-- **Two markets carry the business:** the USA (51.1%) and Mexico (39.9%) generate about 91% of gross profit; Canada contributes only 9.0%.
-- **Sales peak at year end:** November (114K) and December (120K) bring in about 19.5% of annual revenue, while other months stay between 92K and 101K → **plan stock and staffing ahead of the peak**.
-
-**Brands – 1 January to 11 December 2018**
-- **Revenue is spread across many brands:** the #1 brand, Hermanos (35,276), holds only 3.1% and the top 5 hold 14.4% → **low dependence on any single brand**.
-
-**Sales team – 2018 to 2019**
-- **Revenue is 2,062,160,000 from 1,951 contracts**, about 1.06M per contract.
-- **QL04 (349M) and QL07 (335M)** lead the seven managers and bring in about 33% of revenue.
-- **Miền Nam (South) is the largest region (39.16%)**, yet the five lowest-revenue employees are also there → **review workload and coaching**.
-
+- **Two markets carry the business:** the USA (51.1%) and Mexico (39.9%) generate about 91% of gross profit; Canada contributes 9.0%.
+- **Sales peak at year end:** November (114K) and December (120K) bring in about 19.5% of annual revenue, while January to October stays between 92K and 101K → **plan stock and staffing ahead of Q4**.
+ 
+**Brands, 1 January – 11 December 2018 (page 1)**
+- **Revenue is spread across many brands:** the #1 brand, Hermanos (35,276), holds only 3.1% of revenue and the top 5 hold 14.4% → low dependence on any single brand.
+ 
+**Sales team, 2018 – 2019 (page 3)**
+- **Revenue is 2,062,160,000 from 1,951 contracts**, or about 1.06M per contract.
+- **QL04 (349M) and QL07 (335M)** lead the seven managers and together bring in about 33% of revenue.
+- **Miền Nam (South) is the largest region (39.16%)**, yet the five lowest-revenue employees are also there → **review workload and coaching in this region**.
+ 
 ## ⚠️ Limitations
 - **Top customers are grouped by first name**, so different customers who share a name are combined. Grouping by `customer_id` would give the true ranking.
 - **`BCDoanhSo` is not related to the other tables**, so page 3 cannot be compared directly with pages 1 and 2.
